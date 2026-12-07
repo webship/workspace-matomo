@@ -99,8 +99,9 @@ bash cmd-tools-matomo-cli.sh analytics --tidy                # put back what a t
 bash cmd-tools-matomo-cli.sh analytics --run "core:version"  # a command of Matomo's console, in the web container
 ```
 
-`--tidy` puts back the privacy settings, removes the goals, websites and segments that are not the sample data's, and
-the visits a test run made today (with Matomo's own GDPR tools).
+`--tidy` puts back the privacy settings, removes the goals, websites and segments that are not the sample data's and
+the visits a test run made today (with Matomo's own GDPR tools), and unblocks an address Matomo blocked after refused
+sign-ins (a test run refuses some on purpose).
 
 ## Testing a site
 

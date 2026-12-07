@@ -426,8 +426,10 @@ function matomo_cli_tool() {
     matomo_archive && echo "The reports are archived." ;
   elif [ "${TIDY}" == 'yes' ] ; then
     # What a test run left: the privacy settings put back, the goals, websites and segments that are not the sample
-    # data's, and the visits it made today.
+    # data's, the visits it made today, and an address blocked after refused sign-ins.
     matomo_input | matomo_site tidy ;
+    # The addresses Matomo blocked after refused sign-ins (a test run refuses some on purpose).
+    matomo_exec "./console login:unblock-blocked-ips" < /dev/null > /dev/null && echo "Blocked addresses unblocked." ;
   elif [ "${RUN}" != '_none_' ] ; then
     # A command of Matomo's own console, in the web container (core:version, core:archive …).
     if ! [[ "${RUN}" =~ ^[a-z][a-z0-9:-]*([[:space:]]+--?[A-Za-z0-9=._/:@-]+)*$ ]] ; then

@@ -22,7 +22,7 @@ parser.add_argument('-A', '--archive',
 parser.add_argument('-t', '--tidy',
                     action='store_true',
                     default=False,
-                    help='Put back what a test run left: the privacy settings, the goals, websites and segments that are not the sample data\'s, and the visits it made today (removed with Matomo\'s own GDPR tools).')
+                    help='Put back what a test run left: the privacy settings, the goals, websites and segments that are not the sample data\'s, the visits it made today (removed with Matomo\'s own GDPR tools), and an address blocked after refused sign-ins.')
 parser.add_argument('-r', '--run',
                     dest='RUN',
                     default="_none_",
