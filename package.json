@@ -1,0 +1,114 @@
+{
+  "name": "@webship.co/workspace-matomo",
+  "version": "1.0.0",
+  "description": "Matomo for Webship Workspace: the builder (`cmd-matomo-project.sh`, a site of the open-source web analytics on the Workspace's php stack, from the release zip it pins, installed by Matomo's own web installer and set to work offline), its tool (`cmd-tools-matomo-cli.sh`), the default accounts, sample data (test pages that carry the tracking code, seven days of visits, a goal, a segment), the step pack in the testing setup, and its AI agents, skills, commands and prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-matomo.git"
+  },
+  "workspacePlugin": {
+    "name": "matomo",
+    "label": "Matomo",
+    "summary": "A builder for Matomo sites (web analytics) on the php stack, with test pages, sample visits and the step pack",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "typeActions": {
+      "matomo": [
+        "sites",
+        "code"
+      ]
+    },
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-matomo-project.sh",
+        "commands/cmd-tools-matomo-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-matomo.sh"
+      ],
+      "args": [
+        "scripts/args/arg-matomo.sh",
+        "scripts/args/arg-matomo-cli.sh"
+      ],
+      "machine": [
+        "scripts/matomo-site.php",
+        "scripts/webship-test/index.html",
+        "scripts/webship-test/products.html",
+        "scripts/webship-test/contact.html",
+        "scripts/webship-test/search.html",
+        "scripts/webship-test/privacy.html",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/matomo-site-builder.md",
+        "ai/agents/matomo-tester.md"
+      ],
+      "skills": [
+        "ai/skills/matomo-scenarios"
+      ],
+      "commands": [
+        "ai/commands/matomo-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/matomo-build-and-test.md"
+      ]
+    },
+    "features": [
+      "features/matomo.feature",
+      "features/matomo-runtimes.feature"
+    ],
+    "featuresSite": "cmd-matomo-project.sh ci-matomo --install --add-users --sample-data --runtime docker"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
