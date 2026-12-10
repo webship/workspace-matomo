@@ -101,7 +101,8 @@
     "features",
     "scripts",
     "testing",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "devDependencies": {
     "@types/node": "^24.0.0",
