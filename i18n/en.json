@@ -1,0 +1,11 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker` or `podman` at the address the runtime gives it.",
+  "\"` runs a command of Matomo's console in the web container.",
+  "` sets up webship-js with the Matomo step pack; `--run` runs the suite.",
+  "`--sample-data` adds the sample data later, `--archive` archives the reports, `--tidy` puts back what a test run left (privacy settings, extra goals, websites, segments, today's visits), `--add-users` gives the default accounts back their passwords and access, `--cancel-users` deletes them (Matomo cannot suspend an account), `--run \"",
+  "`bash cmd-matomo-project.sh",
+  "`bash cmd-tools-matomo-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "on DDEV at https://"
+]

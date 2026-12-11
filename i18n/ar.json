@@ -1,0 +1,13 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, or with `--runtime docker` or `podman` at the address the runtime gives it.": ".ddev.site، أو مع `--runtime docker` أو `podman` على العنوان الذي تعطيه بيئة التشغيل.",
+  "\"` runs a command of Matomo's console in the web container.": "\"` يشغّل أمرًا من وحدة تحكم Matomo في حاوية الويب.",
+  "` sets up webship-js with the Matomo step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Matomo؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`--sample-data` adds the sample data later, `--archive` archives the reports, `--tidy` puts back what a test run left (privacy settings, extra goals, websites, segments, today's visits), `--add-users` gives the default accounts back their passwords and access, `--cancel-users` deletes them (Matomo cannot suspend an account), `--run \"": "`--sample-data` يضيف بيانات العينة لاحقًا، و`--archive` يؤرشف التقارير، و`--tidy` يعيد ما تركه تشغيل اختبار (إعدادات الخصوصية، والأهداف الإضافية، والمواقع، والشرائح، وزيارات اليوم)، و`--add-users` يعيد إلى الحسابات الافتراضية كلمات مرورها وصلاحياتها، و`--cancel-users` يحذفها (لا يستطيع Matomo تعليق حساب)، و`--run \"",
+  "`bash cmd-matomo-project.sh": "`bash cmd-matomo-project.sh",
+  "`bash cmd-tools-matomo-cli.sh": "`bash cmd-tools-matomo-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "on DDEV at https://": "على DDEV على https://",
+  "Matomo": "Matomo",
+  "A builder for Matomo sites (web analytics) on the php stack, with test pages, sample visits and the step pack": "منشئ لمواقع Matomo (تحليلات الويب) على حزمة php، مع صفحات اختبار وزيارات عينة وحزمة الخطوات"
+}
