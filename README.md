@@ -125,6 +125,10 @@ the reports are about (`site`), the address of the test pages (`testPages`), the
 | Command | `/matomo-test <site>` | Set the testing stack up, run the suite, report |
 | Prompt | `matomo-build-and-test` | Build a site and prove it with its first feature |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Matomo itself is GPL-3.0: the plugin downloads Matomo's own release and carries none of it.
